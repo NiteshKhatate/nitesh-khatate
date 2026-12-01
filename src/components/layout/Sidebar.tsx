@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ArrowLeft, ArrowRight, List, X } from "@phosphor-icons/react";
 
 const navigationItems = [
   { label: "Home", href: "#home", number: "01" },
@@ -46,7 +47,7 @@ export function Sidebar({ name }: { name: string }) {
         aria-controls="resume-navigation"
         onClick={() => setIsMobileOpen((open) => !open)}
       >
-        <span aria-hidden="true">{isMobileOpen ? "×" : "☰"}</span>
+        {isMobileOpen ? <X size={22} weight="bold" aria-hidden="true" /> : <List size={22} weight="bold" aria-hidden="true" />}
       </button>
       {isMobileOpen && <button className="sidebar-backdrop" type="button" aria-label="Close navigation menu" onClick={closeMobileMenu} />}
       <aside
@@ -64,7 +65,7 @@ export function Sidebar({ name }: { name: string }) {
             aria-controls="resume-navigation"
             onClick={() => setIsCollapsed((collapsed) => !collapsed)}
           >
-            <span aria-hidden="true">{isCollapsed ? "→" : "←"}</span>
+            {isCollapsed ? <ArrowRight size={16} weight="bold" aria-hidden="true" /> : <ArrowLeft size={16} weight="bold" aria-hidden="true" />}
           </button>
         </div>
         <a className="sidebar__identity" href="#home" onClick={closeMobileMenu}>
