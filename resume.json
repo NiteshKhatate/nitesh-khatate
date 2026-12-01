@@ -1,0 +1,315 @@
+{
+  "personal": {
+    "name": "Nitesh Nitin Khatate",
+    "professionalTitle": "Senior Fullstack Developer",
+    "location": "Virar, Maharashtra, India",
+    "email": "nnkhatate@gmail.com",
+    "phone": "9137348804",
+    "linkedin": "https://www.linkedin.com/in/nitesh-khatate-5b874278/",
+    "publicContact": {
+      "showEmail": true,
+      "showPhone": true,
+      "showLocation": true,
+      "showLinkedIn": true
+    },
+    "residentialAddress": {
+      "value": "201, C Wing, Om Shree Green Park CHS, Agashi Road, Bolinj, Virar (W) - 401303",
+      "showPublicly": false
+    }
+  },
+  "summary": {
+    "description": "Senior Fullstack Developer with 8+ years of experience building scalable web applications using React, Next.js, TypeScript and modern frontend architectures. Experienced in developing enterprise SaaS products, financial platforms and logistics systems while collaborating across frontend, backend and DevOps teams. Passionate about performance optimisation, reusable component design and delivering intuitive user experiences.",
+    "coreCompetencies": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "REST APIs",
+      "Frontend Architecture",
+      "Responsive UI",
+      "Performance Optimization"
+    ]
+  },
+  "experience": [
+    {
+      "id": "mnd-solutions",
+      "company": "MND Solutions",
+      "role": "Fullstack Developer",
+      "location": "Mumbai",
+      "startDate": "May 2022",
+      "endDate": "Present",
+      "highlights": [
+        "Developed enterprise web applications using React, Next.js and TypeScript.",
+        "Collaborated with backend engineers using NestJS and Supabase."
+      ]
+    },
+    {
+      "id": "studysid-edutech-solutions",
+      "company": "Studysid Edutech Solutions",
+      "role": "Software Developer",
+      "location": "Mumbai",
+      "startDate": "December 2017",
+      "endDate": "April 2022",
+      "highlights": [
+        "Developed and maintained the company's flagship education platform, contributing to both frontend and backend development.",
+        "Worked with PHP, CodeIgniter, MySQL, JavaScript, HTML, CSS, and Bootstrap to build scalable web applications.",
+        "Implemented new features, resolved production issues, and enhanced existing modules based on business requirements."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "holocene",
+      "name": "Holocene",
+      "description": "Developing a web application that automates cross-border supply chain operations in the shipping industry. The platform offers real-time shipment tracking and streamlines delivery documentation, significantly improving delivery speed and efficiency.",
+      "highlights": [
+        "Contributed to the development of an enterprise logistics platform for cross-border shipment management.",
+        "Built reusable React components, reducing duplicate UI implementation across multiple modules.",
+        "Integrated backend APIs using NestJS.",
+        "Worked with Prisma ORM and Supabase.",
+        "Simplified shipment documentation workflow, reducing manual processing steps."
+      ],
+      "technologies": [
+        "React",
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Frontegg",
+        "Cursor AI",
+        "JavaScript",
+        "TypeScript",
+        "React Query",
+        "Formik",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "aionios-alpha-system",
+      "name": "Aionios Alpha System",
+      "description": "Working on a Portfolio Management System designed to help users manage and analyse their investment portfolios.",
+      "highlights": [
+        "Contributed to the Broker and Stocks modules, implementing complex calculations for brokerage charges, average stock prices, and profit/loss analysis based on real-time and historical data.",
+        "Integrated Supabase for authentication and database operations."
+      ],
+      "technologies": [
+        "React",
+        "Supabase",
+        "Cursor AI",
+        "JavaScript",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "bread-payments",
+      "name": "Bread Payments",
+      "description": "Built a web application that enables users to apply for loans to purchase consumer goods. The platform is part of Bread Financial’s suite of financial services, which includes lending and payment solutions.",
+      "highlights": [
+        "Contributed to front-end development, focusing on building user-friendly interfaces.",
+        "Developed responsive React-based user interfaces for loan application workflows."
+      ],
+      "technologies": [
+        "React",
+        "MUI (Material UI)",
+        "JavaScript",
+        "TypeScript",
+        "Axios",
+        "React Hook Form"
+      ]
+    },
+    {
+      "id": "studysid",
+      "name": "Studysid",
+      "description": "Developed a web platform that connects students with coaching institutes, allowing them to browse, compare, and book classes based on their preferences.",
+      "highlights": [
+        "Worked across the full stack, contributing to both frontend and backend development.",
+        "Backend: Utilised PHP, MySQL, and the CodeIgniter framework.",
+        "Frontend: Built interactive user interfaces using JavaScript, BackboneJS, HTML, CSS, and Bootstrap."
+      ],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CodeIgniter",
+        "jQuery",
+        "BackboneJS",
+        "UnderscoreJS",
+        "CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "petcare",
+      "name": "Petcare",
+      "description": "Built a web-based application to help pet shops efficiently manage their store operations and inventory.",
+      "highlights": [
+        "Focused on frontend development of key modules, including Customer Management, Memberships, Billing, and Product Catalogue.",
+        "Developed intuitive and responsive forms to improve usability and streamline day-to-day business processes."
+      ],
+      "technologies": [
+        "React",
+        "Next.js",
+        "MUI (Material UI)",
+        "JavaScript",
+        "TypeScript",
+        "React Query",
+        "Formik",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "students-book-depot",
+      "name": "Student’s Book Depot",
+      "description": "Developed a full-stack web platform that enables students from partnered schools to order and track essential stationery items, including textbooks, notebooks, and other study materials.",
+      "highlights": [
+        "Collaborated end-to-end as a full-stack developer, handling both frontend and backend development.",
+        "Integrated features such as order placement, tracking, and school-specific product catalogues to streamline the ordering process.",
+        "Supported partnerships with multiple schools through contract-based inventory and order management."
+      ],
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CodeIgniter",
+        "jQuery",
+        "BackboneJS",
+        "UnderscoreJS",
+        "CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "my-next-developer",
+      "name": "My Next Developer",
+      "description": "Developed and maintained the company's official website to showcase engineering expertise and attract potential clients through a modern, interactive user experience.",
+      "highlights": [
+        "Developed responsive and interactive user interfaces using React, Next.js, and Tailwind CSS, focusing on delivering an engaging UI/UX.",
+        "Deployed and maintained the application on Vercel, ensuring fast performance, scalability, and seamless production releases."
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "Vercel",
+        "JavaScript",
+        "TypeScript",
+        "Claude AI"
+      ]
+    },
+    {
+      "id": "splitly",
+      "name": "Splitly",
+      "description": "Developing a full-stack expense-sharing web application that enables users to manage shared expenses and track balances between individuals and groups. The application is designed with a focus on scalability, security, and a consistent user experience.",
+      "highlights": [
+        "Designed and developed the application using Next.js and TypeScript, following a reusable component-based frontend architecture.",
+        "Designed the database structure using Supabase and PostgreSQL, with Row Level Security (RLS) for secure data access.",
+        "Built a standardised design system for reusable UI components, including buttons, forms, inputs, typography, and other common interface elements.",
+        "Structured the application for serverless deployment on Vercel and incorporated modern development practices and AI-assisted development workflows."
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "Vercel"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "PHP"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Material UI",
+        "Bootstrap",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "NestJS",
+        "Node.js",
+        "Express.js",
+        "CodeIgniter"
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "Supabase",
+        "MongoDB"
+      ]
+    },
+    {
+      "category": "ORM",
+      "items": [
+        "Prisma"
+      ]
+    },
+    {
+      "category": "DevOps & Deployment",
+      "items": [
+        "Docker",
+        "CI/CD",
+        "Render",
+        "Vercel"
+      ]
+    },
+    {
+      "category": "AI Tools",
+      "items": [
+        "Claude AI",
+        "Cursor AI",
+        "GPT"
+      ]
+    },
+    {
+      "category": "Methodologies",
+      "items": [
+        "Agile",
+        "Scrum"
+      ]
+    },
+    {
+      "category": "Developer Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "Figma",
+        "Jira"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "mumbai-university-bsc",
+      "institution": "Mumbai University",
+      "qualification": "B.Sc. Computer Science",
+      "location": "Mumbai",
+      "startYear": "2009",
+      "endYear": "2012"
+    },
+    {
+      "id": "pune-university-mca",
+      "institution": "Pune University",
+      "qualification": "MCA",
+      "location": "Pune",
+      "startYear": "2013",
+      "endYear": "2015"
+    }
+  ]
+}
